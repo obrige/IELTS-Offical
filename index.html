@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BC雅思官方核心考点全解析 — 学习手册</title>
+    <style>
+        :root {
+            --speaking: #2b6cb0;
+            --speaking-bg: #ebf4ff;
+            --speaking-border: #bee3f8;
+            --speaking-accent: #3182ce;
+            --writing1: #c05621;
+            --writing1-bg: #fffaf0;
+            --writing1-border: #fbd38d;
+            --writing1-accent: #dd6b20;
+            --writing2: #276749;
+            --writing2-bg: #f0fff4;
+            --writing2-border: #9ae6b4;
+            --writing2-accent: #38a169;
+            --summary: #6b46c1;
+            --summary-bg: #faf5ff;
+            --summary-border: #d6bcfa;
+            --bg: #f7fafc;
+            --card-bg: #ffffff;
+            --text: #2d3748;
+            --text-light: #4a5568;
+            --border: #e2e8f0;
+            --shadow: 0 1px 3px rgba(0,0,0,.08),0 1px 2px rgba(0,0,0,.06);
+            --shadow-md: 0 4px 6px rgba(0,0,0,.07),0 2px 4px rgba(0,0,0,.06);
+            --radius: 10px;
+            --radius-sm: 6px;
+        }
+        *{box-sizing:border-box;margin:0;padding:0}
+        body{
+            font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+            background:#edf2f7;color:var(--text);line-height:1.75;font-size:15.5px;
+        }
+        .hero{
+            background:linear-gradient(135deg,#1a202c 0%,#2d3748 40%,#1a365d 100%);
+            color:#fff;padding:48px 24px 40px;text-align:center;position:relative;overflow:hidden;
+        }
+        .hero::after{
+            content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;
+            background:radial-gradient(circle at 30% 70%,rgba(49,130,206,.25) 0%,transparent 50%),
+            radial-gradient(circle at 70% 20%,rgba(56,161,105,.2) 0%,transparent 50%);
+            pointer-events:none;
+        }
+        .hero h1{font-size:2rem;font-weight:800;letter-spacing:-.02em;position:relative;z-index:1}
+        .hero h1 .brand{color:#fbbf24}
+        .hero p{margin-top:10px;font-size:1.05rem;opacity:.85;position:relative;z-index:1;max-width:640px;margin-inline:auto}
+        .hero .badge-row{margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1}
+        .hero .badge{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:5px 14px;border-radius:20px;font-size:.85rem;letter-spacing:.01em}
+        .container{max-width:960px;margin:0 auto;padding:24px 20px 60px}
+        .toc{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:28px 30px;margin-bottom:32px;box-shadow:var(--shadow)}
+        .toc h2{font-size:1.25rem;margin-bottom:16px;color:#1a202c;display:flex;align-items:center;gap:8px}
+        .toc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+        @media(max-width:600px){.toc-grid{grid-template-columns:1fr}}
+        .toc a{color:var(--speaking-accent);text-decoration:none;font-weight:500;font-size:.93rem;border-bottom:1px dashed transparent;transition:border .2s}
+        .toc a:hover{border-bottom-color:currentColor}
+        .toc .tag{display:inline-block;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:2px 8px;border-radius:4px;margin-right:4px;vertical-align:2px}
+        .tag-sp{background:#bee3f8;color:#2b6cb0}
+        .tag-w1{background:#fbd38d;color:#92400e}
+        .tag-w2{background:#9ae6b4;color:#22543d}
+        .section{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:32px 30px;margin-bottom:28px;box-shadow:var(--shadow);scroll-margin-top:20px}
+        .section h2{font-size:1.45rem;font-weight:700;margin-bottom:6px;display:flex;align-items:center;gap:10px}
+        .section h2 .icon{width:32px;height:32px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+        .section h3{font-size:1.1rem;font-weight:700;margin:28px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--border)}
+        .section h4{font-size:.98rem;font-weight:700;margin:20px 0 6px}
+        .sec-speaking h2 .icon{background:var(--speaking-bg);color:var(--speaking)}
+        .sec-speaking h3{border-bottom-color:var(--speaking-border);color:var(--speaking)}
+        .sec-writing1 h2 .icon{background:var(--writing1-bg);color:var(--writing1)}
+        .sec-writing1 h3{border-bottom-color:var(--writing1-border);color:var(--writing1)}
+        .sec-writing2 h2 .icon{background:var(--writing2-bg);color:var(--writing2)}
+        .sec-writing2 h3{border-bottom-color:var(--writing2-border);color:var(--writing2)}
+        .sec-summary h2 .icon{background:var(--summary-bg);color:var(--summary)}
+        .quote-block{background:#f7fafc;border-left:4px solid #a0aec0;padding:14px 18px;margin:14px 0;border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-style:italic;color:#4a5568;font-size:.93rem}
+        .quote-block.good{border-left-color:#38a169;background:#f0fff4}
+        .quote-block.bad{border-left-color:#e53e3e;background:#fff5f5}
+        .quote-block.strategy{border-left-color:#3182ce;background:#ebf8ff}
+        .quote-block.key{border-left-color:#d69e2e;background:#fffff0}
+        .quote-label{display:inline-block;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;padding:2px 8px;border-radius:3px;font-style:normal}
+        .ql-good{background:#c6f6d5;color:#22543d}
+        .ql-bad{background:#fed7d7;color:#9b2c2c}
+        .ql-strat{background:#bee3f8;color:#2b6cb0}
+        .ql-key{background:#fefcbf;color:#744210}
+        .table-wrap{overflow-x:auto;margin:16px 0}
+        table{width:100%;border-collapse:collapse;font-size:.9rem}
+        thead th{background:#edf2f7;font-weight:700;text-align:left;padding:10px 14px;border-bottom:2px solid #cbd5e0;white-space:nowrap}
+        tbody td{padding:9px 14px;border-bottom:1px solid #e2e8f0;vertical-align:top}
+        tbody tr:hover{background:#f7fafc}
+        .hl-blue{background:#bee3f8;padding:1px 5px;border-radius:3px;color:#2b6cb0;font-weight:600}
+        .hl-green{background:#c6f6d5;padding:1px 5px;border-radius:3px;color:#22543d;font-weight:600}
+        .hl-orange{background:#fbd38d;padding:1px 5px;border-radius:3px;color:#92400e;font-weight:600}
+        .hl-purple{background:#e9d8fd;padding:1px 5px;border-radius:3px;color:#553c9a;font-weight:600}
+        .strategy-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:14px 0}
+        .strategy-card{background:#f7fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:16px 18px}
+        .strategy-card .num{display:inline-block;width:26px;height:26px;border-radius:50%;background:var(--speaking);color:#fff;text-align:center;line-height:26px;font-size:.8rem;font-weight:700;margin-right:8px}
+        .strategy-card strong{display:block;margin-top:6px;font-size:.93rem}
+        .formula-box{background:linear-gradient(135deg,#fffbeb 0%,#fefcbf 100%);border:2px solid #f6e05e;border-radius:var(--radius);padding:22px 24px;margin:18px 0;text-align:center;font-size:1.05rem;font-weight:700}
+        .formula-box .arrow{color:#d69e2e;margin:0 4px}
+        .chart-figure{margin:18px 0;text-align:center;background:#fafafa;border:1px solid #e2e8f0;border-radius:var(--radius);padding:20px 16px 14px}
+        .chart-figure img{max-width:100%;height:auto;border-radius:4px;display:block;margin:0 auto}
+        .chart-figure figcaption{font-size:.82rem;color:#718096;margin-top:10px;font-style:italic}
+        .back-top{position:fixed;bottom:24px;right:24px;width:44px;height:44px;border-radius:50%;background:#2d3748;color:#fff;border:none;cursor:pointer;font-size:1.2rem;box-shadow:var(--shadow-md);transition:all .2s;z-index:99}
+        .back-top:hover{background:#1a202c;transform:translateY(-2px)}
+        @media print{body{background:#fff;font-size:13px;line-height:1.6}.hero{background:#1a202c!important;-webkit-print-color-adjust:exact}.section{box-shadow:none;break-inside:avoid;page-break-inside:avoid}.back-top{display:none}.chart-figure{break-inside:avoid}}
+        @media(max-width:640px){.hero h1{font-size:1.4rem}.section{padding:20px 16px}.strategy-grid{grid-template-columns:1fr}}
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1><span class="brand">BC雅思</span> 官方核心考点全解析</h1>
+        <p>基于英国文化教育协会官方资料 · 口语 + 写作 听说读写全科集锦</p>
+        <div class="badge-row">
+            <span class="badge">🎤 口语 Speaking</span>
+            <span class="badge">📊 写作 Task 1</span>
+            <span class="badge">📝 写作 Task 2</span>
+            <span class="badge">📋 完整原文引用</span>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <nav class="toc" id="toc">
+            <h2>📑 目录导航</h2>
+            <div class="toc-grid">
+                <div><a href="#sp-part1"><span class="tag tag-sp">口语</span> Part 1 — 日常问答与扩展策略</a></div>
+                <div><a href="#sp-part2"><span class="tag tag-sp">口语</span> Part 2 — 话题卡与1分钟规划</a></div>
+                <div><a href="#sp-part2-extend"><span class="tag tag-sp">口语</span> Part 2 — 四层扩展结构</a></div>
+                <div><a href="#sp-idiom"><span class="tag tag-sp">口语</span> 地道表达与习语大全</a></div>
+                <div><a href="#sp-part3"><span class="tag tag-sp">口语</span> Part 3 — 六大语言功能</a></div>
+                <div><a href="#sp-part3-formula"><span class="tag tag-sp">口语</span> Part 3 — 答题公式与范例</a></div>
+                <div><a href="#w1-line"><span class="tag tag-w1">Task 1</span> 线图·交通方式</a></div>
+                <div><a href="#w1-pie"><span class="tag tag-w1">Task 1</span> 饼图+表格·能源</a></div>
+                <div><a href="#w1-bar"><span class="tag tag-w1">Task 1</span> 柱状图·降雨量</a></div>
+                <div><a href="#w1-project"><span class="tag tag-w1">Task 1</span> 线图+预测·人口</a></div>
+                <div><a href="#w1-gender"><span class="tag tag-w1">Task 1</span> 柱状图·男女对比</a></div>
+                <div><a href="#w1-process"><span class="tag tag-w1">Task 1</span> 流程图·太阳能水泵</a></div>
+                <div><a href="#w2-global"><span class="tag tag-w2">Task 2</span> 全球化·利弊</a></div>
+                <div><a href="#w2-pe"><span class="tag tag-w2">Task 2</span> 体育课·双边讨论</a></div>
+                <div><a href="#w2-chores"><span class="tag tag-w2">Task 2</span> 家务·双边讨论</a></div>
+                <div><a href="#w2-parents"><span class="tag tag-w2">Task 2</span> 父母决定·Should型</a></div>
+                <div><a href="#w2-solar"><span class="tag tag-w2">Task 2</span> 太阳能·利弊+原因</a></div>
+                <div><a href="#w2-arts"><span class="tag tag-w2">Task 2</span> 艺术科目·同意与否</a></div>
+                <div><a href="#summary"><span class="tag" style="background:#e9d8fd;color:#553c9a;">总</span> 评分标准与备考总表</a></div>
+            </div>
+        </nav>
+
+        <section class="section sec-speaking" id="sp-part1">
+            <h2><span class="icon">🎤</span>口语 Part 1 — 日常问答与扩展策略</h2>
+            <h3>六大扩展策略（Activity 1.2）</h3>
+            <p>官方明确指出，Part 1 高分关键在于<strong>不能只回答一句话</strong>，需通过以下策略扩展：</p>
+            <div class="strategy-grid">
+                <div class="strategy-card"><span class="num">1</span><strong>给出原因或例子</strong><span style="font-size:.8rem;color:#718096;">Giving a reason / example</span></div>
+                <div class="strategy-card"><span class="num">2</span><strong>讲述个人经历故事</strong><span style="font-size:.8rem;color:#718096;">Telling a personal story</span></div>
+                <div class="strategy-card"><span class="num">3</span><strong>添加个人观点</strong><span style="font-size:.8rem;color:#718096;">Adding a personal opinion</span></div>
+                <div class="strategy-card"><span class="num">4</span><strong>争取思考时间</strong><span style="font-size:.8rem;color:#718096;">Buying thinking time</span></div>
+                <div class="strategy-card"><span class="num">5</span><strong>添加强调</strong><span style="font-size:.8rem;color:#718096;">Adding emphasis</span></div>
+                <div class="strategy-card"><span class="num">6</span><strong>讲笑话或趣事</strong><span style="font-size:.8rem;color:#718096;">Telling a joke / funny story</span></div>
+            </div>
+            <h3>策略① 给出原因或例子</h3>
+            <div class="quote-block good"><span class="quote-label ql-good">✓ 高分范例</span>"Oh, I prefer emails, <strong>because</strong> I work in front of a computer all day so this is easy for me. I'm not very good at texting. I know I'm a bit old-fashioned."</div>
+            <div class="quote-block good"><span class="quote-label ql-good">✓ 高分范例</span>"I think that men probably admire competence more than women do, and maybe women prefer personal qualities, <strong>such as</strong> kindness."</div>
+            <h3>策略② 讲述个人经历故事</h3>
+            <div class="quote-block good"><span class="quote-label ql-good">✓ 高分范例</span>"Well, I haven't actually. My mum tends to do all the cooking in our house. <strong>But I did bake some biscuits once. They were terrible! No-one would eat them.</strong>"</div>
+            <div class="quote-block good"><span class="quote-label ql-good">✓ 高分范例</span>"I can't really remember; it was so long ago. But I do remember very clearly going to see Teenage Mutant Ninja Turtles. <strong>I was so scared that my mum had to take me out of the movie.</strong>"</div>
+            <h3>策略③ 添加个人观点</h3>
+            <div class="quote-block good"><span class="quote-label ql-good">✓ 高分范例</span>"Oh yes, <strong>I LOVE it!</strong> It's my favourite free time activity. <strong>I think</strong> I spend far too much money, though, and I'd spend more if I had it!"</div>
+            <h3>策略④ 争取思考时间</h3>
+            <div class="quote-block strategy"><span class="quote-label ql-strat">💡 可用表达</span><strong>"Well…"</strong> · <strong>"Oh, I suppose…"</strong> · <strong>"I'm not sure…"</strong> · <strong>"I can't really remember; it was so long ago…"</strong></div>
+            <h3>策略⑤⑥ 强调 + 幽默</h3>
+            <div class="quote-block good"><span class="quote-label ql-good">✓ 高分范例</span>"Oh yes, I <strong>LOVE</strong> it!" &nbsp;|&nbsp; "I was <strong>so</strong> scared that my mum had to take me out of the movie." &nbsp;|&nbsp; "But I did bake some biscuits once. <strong>They were terrible! No-one would eat them.</strong>"</div>
+        </section>
+
+        <section class="section sec-speaking" id="sp-part2">
+            <h2><span class="icon">🎯</span>口语 Part 2 — 话题卡与1分钟规划</h2>
+            <h3>核心考点：识别话题类型并匹配合适时态</h3>
+            <p>官方明确指出三类话题及其时态要求。拿到话题卡后，<strong>必须先问自己三个问题</strong>：</p>
+            <div class="quote-block key">
+                <span class="quote-label qlstrong topic.</B>strong           ="-wrap">
+                <>
+                    <thead><tr><th>类型</th><th>题干信号</th><th>时态要求</th><th>官方话题卡示例</th></tr></thead>
+                    <tbody>
+                        <tr><td><span class="hl-blue">A. 过去经历/事件</span></td><td>"Talk about a time when…"</td><td><strong>过去时</strong></td><td>Topic Card 1: <em>"Talk about a time when you had to work very hard to achieve a goal"</em><br>Topic Card 2: <em>"Talk about a story in the news that made a big impression on you."</em></td></tr>
+                        <tr><td><span class="hl-green">B. 事实/日常</span></td><td>"Talk about a person you know…"</td><td><strong>现在时</strong>（事实）+ <strong>过去时</strong>（个人经历）</td><td>Topic Card 4: <em>"Talk about a person you know who you admire very much."</em></td></tr>
+                        <tr><td><span class="hl-orange">C. 未来计划/梦想</span></td><td>"Talk about a city you would like to visit…"</td><td><strong>would / would like to</strong></td><td>Topic Card 3: <em>"Talk about a city you would like to visit one day."</em></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3>1分钟规划：关键词笔记法</h3>
+            <p>官方示范的 Candidate Notes 模板（以 "Achieving a Goal" 为例）：</p>
+            <div class="quote-block key">
+                <span class="quote-label ql-key">📝 Candidate Notes: Achieving a Goal</span>
+                <strong>Goal:</strong><br>
+                <strong>What</strong> — a 4-day walk in the mountains<br>
+                <strong>When</strong> — last year, March<br>
+                <strong>What I did</strong> — walked every day, swam, took long walks sometimes, increased the speed and distance<br>
+                <strong>Why</strong> — great holiday with my husband, wanted to enjoy it, personal achievement
+            </div>
+            <div class="quote-block strategy"><span class="quote-label ql-strat">📋 官方指令</span>"Then spend <strong>one minute</strong> (time yourself!) planning each topic. Write down a <strong>few key words</strong> to help you remember your plan."</div>
+        </section>
+
+        <section class="section sec-speaking" id="sp-part2-extend">
+            <h2><span class="icon">📐</span>口语 Part 2 — 长篇扩展的四层结构</h2>
+            <p>官方用颜色标注对比了"基础回答"（Response A）与"高分回答"（Response B），揭示扩展的<strong>四个层次</strong>。</p>
+            <h3>❌ Response A（基础版 — 不充分）</h3>
+            <div class="quote-block bad"><span class="quote-label ql-bad">✗ 仅回答要点，无扩展</span>"One of my recent goals was to go on a four-day walk in the mountains in the South Island. This happened in March of last year. To prepare for this goal, I did a lot of exercise. I walked every day, and I gradually increased the speed and the distance I was walking. Some days we did quite long walks. I also went swimming three times a week. This was an important goal for me because I wanted to have a great holiday with my husband, and I wanted to enjoy the walk and not be too tired. It was also a personal achievement for me."</div>
+            <h3>✅ Response B（高分版 — 四层扩展）</h3>
+            <h4>层次一：<span class="hl-blue">基础回答</span></h4>
+            <div class="quote-block good"><span class="quote-label ql-good">✓ 基础框架</span>"One of my recent goals was to go on a four-day walk in the mountains in the South Island."<br>"I did lots of exercise and training to prepare for this goal."<br>"This goal was important because I really wanted to go on this holiday with my husband. Reaching it also gave me a great sense of personal achievement."</div>
+            <h4>层次二：<span class="hl-green">地点/人物细节</span></h4>
+            <div class="quote-block good"><span class="quote-label ql-good">✓ 细节扩展</span>"<strong>This is one of the famous walks in our country, and it is a very beautiful walk round some bays by the ocean. We planned to stay in hotels each night, so it was going to be a great holiday for my husband and me, but I needed to get fit enough to enjoy it first!</strong>"</div>
+            <h4>层次三：<span class="hl-orange">个人故事</span></h4>
+            <div class="quote-block good"><span class="quote-label ql-good">✓ 故事扩展</span>"<strong>When I started, I was reasonably fit, but I knew I needed to get a lot fitter, so I did a lot of walking. At first, the eight-kilometre circle route near my house was really hard for me, and it took about two hours, but by the end I could do it easily in a much shorter time. On the weekends I went for longer walks with my husband. We used to walk to the Botanical Gardens, which was a long way, but we got to have lunch in a café when we got there, so that was fun!</strong>"<br><br>"<strong>My feet and legs started to hurt with all the exercise, so I went to swimming classes three times a week. I had to get up at 6 am for this! But it was worth it. It really improved my balance and stamina, and it helped those sore muscles, too.</strong>"</div>
+            <h4>层次四：<span class="hl-purple">观点/评论</span></h4>
+            <div class="quote-block good"><span class="quote-label ql-good">✓ 观点反思</span>"<strong>In fact, preparing for the goal was generally a lot of fun, and I found that I had much more energy as I got fitter, too.</strong>"<br><br>"<strong>I was very proud of myself! And of course I was a lot fitter by the end of the training. I resolved to keep up my level of fitness, but unfortunately, I haven't managed to do that. Still, at least I know that I can do it again if I want to, now.</strong>"</div>
+        </section>
+
+        <section class="section sec-speaking" id="sp-idiom">
+            <h2><span class="icon">💬</span>口语高分关键：地道表达与自然风格</h2>
+            <h3>核心考点：口语 ≠ 书面语（Activity 4）</h3>
+            <div class="quote-block key"><span class="quote-label ql-key">⚠️ 官方警告</span>"Answer B is better. It is more <strong>natural and idiomatic</strong>. Although the speaker in Answer A has an extensive vocabulary, some of the words he/she uses are <strong>inappropriate</strong>, e.g. <em>a prestigious city, alluring art works</em>. His/Her style is <strong>more suitable for a written, academic essay than for speaking</strong>."</div>
+            <h3>❌ Answer A — 过于书面化（错误示范）</h3>
+            <div class="quote-block bad"><span class="quote-label ql-bad">✗ 像在背论文</span>"I would like to visit Rome for three reasons. Firstly, it is a <strong>prestigious</strong> city because of its ancient architecture and its cultural significance as the centre of the Roman Catholic religion. Secondly, the city is prominent because of its <strong>alluring</strong> art works including the majestic Sistine Chapel. Finally, it enjoys <strong>distinction</strong> for its cuisine and its wine…"</div>
+            <h3>✅ Answer B — 自然口语（正确示范）</h3>
+            <div class="quote-block good"><span class="quote-label ql-good">✓ 地道自然</span>"A city I'd like to visit is Rome. <strong>I've always wanted to go there</strong>, mainly because of the architecture. <strong>I'd really like to see</strong> the Coliseum. <strong>The idea of</strong> those ancient gladiators fighting in the arena really <strong>captures my imagination</strong>. And, <strong>of course</strong>, <strong>like everyone else</strong>, I'd want to visit the famous art works, especially the Sistine Chapel. The photos I've seen of that <strong>are awe-inspiring</strong>, and the food and the wine are <strong>a big drawcard</strong>, too. <strong>I'd have to try</strong>…"</div>
+            <h3>地道习语/表达大全（官方标注）</h3>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>类别</th><th>官方标注的习语/地道表达</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>Answer B (罗马)</strong></td><td><span class="hl-blue">I've always wanted to go there</span> · <span class="hl-blue">I'd really like to see</span> · <span class="hl-blue">The idea of</span> · <span class="hl-blue">captures my imagination</span> · <span class="hl-blue">of course</span> · <span class="hl-blue">like everyone else</span> · <span class="hl-blue">are awe-inspiring</span> · <span class="hl-blue">a big drawcard</span> · <span class="hl-blue">I'd have to try</span></td></tr>
+                        <tr><td><strong>Avatar 范例</strong></td><td><span class="hl-green">a host of</span> · <span class="hl-green">comes to mind straight away</span> · <span class="hl-green">is actually</span> · <span class="hl-green">a couple of times</span> · <span class="hl-green">I'm not a big fan of</span> · <span class="hl-green">I'm sure you know</span> · <span class="hl-green">to the very top of</span> · <span class="hl-green">such a great spectacle</span> · <span class="hl-green">layered on top of that</span> · <span class="hl-green">living in harmony with nature</span> · <span class="hl-green">part of the environment</span> · <span class="hl-green">taking anything away</span> · <span class="hl-green">cutting down the trees</span> · <span class="hl-green">to make money</span> · <span class="hl-green">very satisfying story</span> · <span class="hl-green">all sorts of</span></td></tr>
+                        <tr><td><strong>Part 3 范例</strong></td><td><span class="hl-orange">put other people first</span> · <span class="hl-orange">look up to</span> · <span class="hl-orange">being kind</span> · <span class="hl-orange">being hard-working</span> · <span class="hl-orange">more prepared to</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section sec-speaking" id="sp-part3">
+            <h2><span class="icon">🧠</span>口语 Part 3 — 深度讨论六大语言功能</h2>
+            <h3>Part 2 → Part 3 话题对应关系（Activity 5）</h3>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Part 2 话题</th><th>Part 3 抽象讨论主题</th></tr></thead>
+                    <tbody>
+                        <tr><td>a movie you enjoyed</td><td><strong>the place of movies in our lives; changes in movie watching</strong></td></tr>
+                        <tr><td>your ideal job</td><td><strong>employment and careers; planning for a career</strong></td></tr>
+                        <tr><td>a time when you learned something new</td><td><strong>education styles; changes in education</strong></td></tr>
+                        <tr><td>a person you admire</td><td><strong>personal qualities that others admire; personal reputation</strong></td></tr>
+                        <tr><td>a piece of clothing you enjoy wearing</td><td><strong>fashion and the fashion industry</strong></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3>Part 3 考查的六大语言功能</h3>
+            <div class="strategy-grid">
+                <div class="strategy-card"><span class="num">Ⅰ</span><strong>列举 List</strong></div>
+                <div class="strategy-card"><span class="num">Ⅱ</span><strong>比较 Compare</strong></div>
+                <div class="strategy-card"><span class="num">Ⅲ</span><strong>推测 Speculate</strong></div>
+                <div class="strategy-card"><span class="num">Ⅳ</span><strong>给观点 Give opinions</strong></div>
+                <div class="strategy-card"><span class="num">Ⅴ</span><strong>谈变化 Talk about changes</strong></div>
+                <div class="strategy-card"><span class="num">Ⅵ</span><strong>给原因 Give reasons</strong></div>
+            </div>
+            <div class="quote-block key"><span class="quote-label ql-key">📌 官方评价</span>"Notice how the examiner has guided the candidate to give more details or to extend his/her answers. <strong>Notice how the candidate's language has become more complex towards the end of the test.</strong>"</div>
+        </section>
+
+        <section class="section sec-speaking" id="sp-part3-formula">
+            <h2><span class="icon">📋</span>口语 Part 3 — 中国考生专属答题公式</h2>
+            <div class="formula-box">① 直接回答<span class="arrow">→</span>② 解释为什么/怎么样<span class="arrow">→</span>③ 举例/证据<span class="arrow">→</span>④ 提及反面或替代观点<span class="arrow">→</span>⑤ 分享个人经历</div>
+            <div class="quote-block strategy"><span class="quote-label ql-strat">📋 官方原文 — Advice for Chinese candidates</span>"In Part 3 of the Speaking test it is especially important to try to extend your answers:<br><strong>① Answer the question directly.</strong><br><strong>② Ask yourself why or how</strong> (and explain in detail).<br><strong>③ Share some evidence or give an example.</strong><br><strong>④ Perhaps mention an alternative or opposite answer.</strong><br><strong>⑤ If it's relevant, share some of your experience too.</strong>"</div>
+            <h3>完整范例分析（逐句标注）</h3>
+            <p><strong>🗣 考察 "列举" (List)</strong></p>
+            <div class="quote-block good"><span class="quote-label ql-good">List</span><em>Examiner:</em> "What qualities make a person admirable?"<br><em>Candidate:</em> "Oh, well, um… <strong>first of all</strong>, I think honesty is a very important quality… <strong>oh, and also</strong>, kindness."</div>
+            <p><strong>🗣 考察 "关系从句 + 名词化 + 比较结构"</strong></p>
+            <div class="quote-block good"><span class="quote-label ql-good">Grammar</span>"I think honesty is a very important quality <strong>that most people admire</strong>"<br>"I think that <strong>being kind</strong> is <strong>one of the most admirable qualities</strong>"</div>
+            <p><strong>🗣 考察 "习语使用"</strong></p>
+            <div class="quote-block good"><span class="quote-label ql-good">Idiom</span>"Sometimes it's very hard to <strong>put other people first</strong>, especially if it is inconvenient, and people <strong>who are prepared to do that</strong> are very rare and special people."</div>
+            <p><strong>🗣 考官引导扩展 → 给更多细节</strong></p>
+            <div class="quote-block good"><span class="quote-label ql-good">Extend</span><em>Examiner:</em> "Can you think of any other qualities?" → "Can you tell me any more about that?"<br><em>Candidate:</em> "Most people <strong>look up to</strong> those who do things well. Successful people are usually admired, aren't they? … <strong>being hard-working</strong> can make you an admirable person."</div>
+            <p><strong>🗣 考察 "比较" (Compare)</strong></p>
+            <div class="quote-block good"><span class="quote-label ql-good">Compare</span><em>Examiner:</em> "Do you think that men and women tend to respect different qualities?"<br><em>Candidate:</em> "I think that men probably admire competence <strong>more than women do</strong>, and <strong>maybe</strong> women prefer personal qualities, such as kindness."</div>
+            <p><strong>🗣 考察 "给原因" (Give reasons)</strong></p>
+            <div class="quote-block good"><span class="quote-label ql-good">Reason</span><em>Examiner:</em> "Why do you think that is?"<br><em>Candidate:</em> "Well, I suppose <strong>it's because of</strong> their traditional roles. You know, women traditionally looked after the children and men worked to earn the money, <strong>so</strong> they grew to admire different qualities … <strong>so maybe that's why</strong> … But I also think <strong>this is changing</strong> and that men and women are <strong>becoming more similar</strong> in their work and attitudes."</div>
+            <p><strong>🗣 考察 "推测未来" (Speculate) — 最高难度</strong></p>
+            <div class="quote-block good"><span class="quote-label ql-good">Speculate (最高难度)</span><em>Examiner:</em> "And do you think this will continue to change in the future?"<br><em>Candidate:</em> "Yes, I'm sure it will. With the growth of social media websites, <strong>I think it's going to become harder and harder</strong> to be an individual … <strong>I think it could become</strong> quite a serious problem, <strong>if the media is able to</strong> control and influence global opinions and attitudes."</div>
+        </section>
+
+        <section class="section sec-writing1" id="w1-line">
+            <h2><span class="icon">📊</span>写作 Task 1 — 线图：四种交通方式 (Chart 1)</h2>
+            <p><strong>图形：</strong> light rail, bus, private cars, motorbike 在 Metropolis 从 1995 到 2020</p>
+            <figure class="chart-figure">
+                <img src="https://cdnjson.com/images/2026/07/04/1.jpg" alt="Chart 1: Four types of transport in Metropolis (1995–2020)" loading="lazy">
+                <figcaption>Chart 1 — Usage of four different types of transport in Metropolis (1995–2020)</figcaption>
+            </figure>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>考点</th><th>原文范例</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>引言改写</strong></td><td>"The line chart <em>illustrates</em> changes in four methods of travel in Metropolis from 1995 to 2020, <em>measured in five-yearly intervals</em>."</td></tr>
+                        <tr><td><strong>总体趋势 (Overview)</strong></td><td>"<em>In general</em>, there was an increase in travel over the period. The use of public transport <em>markedly increased</em>, while private car usage <em>declined slightly</em>."</td></tr>
+                        <tr><td><strong>起点描述</strong></td><td>"Light rail and bus usage was <em>approximately the same</em> in 1995, <em>at around 5 million trips</em>"</td></tr>
+                        <tr><td><strong>剧烈变化</strong></td><td>"in 2000 light rail saw a <em>dramatic increase</em> to reach <em>approximately 7.8 million trips</em> by 2010"</td></tr>
+                        <tr><td><strong>最高点</strong></td><td>"By 2020, this was the <em>most popular form of transport</em> at <em>just over 8 million trips</em>."</td></tr>
+                        <tr><td><strong>保持稳定</strong></td><td>"Usage of buses <em>remained steady</em> as trains grew in popularity"</td></tr>
+                        <tr><td><strong>小幅下降</strong></td><td>"there was a <em>small but steady decline</em> in car usage to <em>just under 6 million</em> in 2020"</td></tr>
+                        <tr><td><strong>波动</strong></td><td>"Motorbike usage <em>fluctuated</em>, but <em>overall</em>, there was a <em>small increase</em> from about 3.5 million trips in 1995 to just under 4 million in 2020."</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section sec-writing1" id="w1-pie">
+            <h2><span class="icon">🥧</span>写作 Task 1 — 饼图+表格：澳大利亚家庭能源 (Charts 2 & 3)</h2>
+            <p><strong>图形：</strong> 能源用途分布（饼图）+ 不同人数家庭用电量（表格）</p>
+            <figure class="chart-figure">
+                <img src="https://cdnjson.com/images/2026/07/04/2.jpg" alt="Charts 2 & 3: Australian household energy usage" loading="lazy">
+                <figcaption>Charts 2 & 3 — Australian household energy usage (pie chart + table)</figcaption>
+            </figure>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>考点</th><th>原文范例</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>引言（两图合一）</strong></td><td>"The pie chart <em>illustrates the proportion of</em> energy consumed by different appliances in an average Australian home."</td></tr>
+                        <tr><td><strong>总体趋势</strong></td><td>"<em>In general</em>, the pie chart shows that temperature control … is the <em>major user</em>, <em>followed by</em> water heating, and the table shows that energy consumed <em>per capita drops as</em> household size increases."</td></tr>
+                        <tr><td><strong>占比表达</strong></td><td>"Heating and cooling devices <em>account for almost 40%</em>"<br>"water heating <em>consumes a quarter</em>"<br>"Other appliances … <em>make up 16%</em>"<br>"<em>Slightly less than half that amount (7%)</em> is used for both refrigeration and lighting"</td></tr>
+                        <tr><td><strong>强调突出数据</strong></td><td>"Standby power comprises <em>a remarkable 3%</em> compared with stoves … that expend <em>only 4%</em>"</td></tr>
+                        <tr><td><strong>范围数据表达</strong></td><td>"a single person's electricity usage is <em>5,000 to 6,500 kWh per annum</em>"</td></tr>
+                        <tr><td><strong>对比</strong></td><td>"<em>whereas</em> two people use a similar amount or not much more"</td></tr>
+                        <tr><td><strong>倍数关系</strong></td><td>"Six people or more … <em>only double</em> the consumption of a two-person household."</td></tr>
+                        <tr><td><strong>总结</strong></td><td>"<em>In summary</em>, all forms of heating and cooling … are major consumers … and it is <em>more economical</em> to live in a larger household."</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section sec-writing1" id="w1-bar">
+            <h2><span class="icon">📊</span>写作 Task 1 — 柱状图：莫斯科 vs 旧金山降雨量 (Chart 4)</h2>
+            <figure class="chart-figure">
+                <img src="https://cdnjson.com/images/2026/07/04/3.jpg" alt="Chart 4: Average yearly rainfall — Moscow vs San Francisco" loading="lazy">
+                <figcaption>Chart 4 — Average yearly rainfall in Moscow and San Francisco (mm)</figcaption>
+            </figure>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>考点</th><th>原文范例</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>引言</strong></td><td>"The bar chart <em>compares</em> the average amount of rain over the year in two cities, San Francisco and Moscow."</td></tr>
+                        <tr><td><strong>总体+关键对比</strong></td><td>"<em>Overall, although</em> the two cities have <em>approximately the same annual rainfall</em>, the <em>distribution</em> of rain over the year is <em>widely different</em>."</td></tr>
+                        <tr><td><strong>比较级</strong></td><td>"Moscow has a <em>more even</em> yearly rainfall <em>than</em> San Francisco."</td></tr>
+                        <tr><td><strong>最低点</strong></td><td>"dropping to <em>an annual low of just under 40 mm</em> in April"</td></tr>
+                        <tr><td><strong>逐渐上升</strong></td><td>"It then <em>rises steadily to a high of</em> about 90 mm in June"</td></tr>
+                        <tr><td><strong>对比转折</strong></td><td>"<em>In contrast</em>, San Francisco <em>illustrates a different trend</em>."</td></tr>
+                        <tr><td><strong>强烈波动</strong></td><td>"It has a <em>widely fluctuating</em> rainfall, with <em>significantly greater annual variation</em>."</td></tr>
+                        <tr><td><strong>最高级</strong></td><td>"December, January and February are <em>by far the rainiest months</em>"</td></tr>
+                        <tr><td><strong>剧烈下降</strong></td><td>"From March onwards, there is a <em>dramatic drop to less than 10 mm</em>"</td></tr>
+                        <tr><td><strong>极致表达</strong></td><td>"<em>effectively no rain falls</em> in July or August"</td></tr>
+                        <tr><td><strong>时间对比</strong></td><td>"Moscow has the most rain in July and August, <em>at a time when</em> San Francisco is <em>virtually dry</em>."</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section sec-writing1" id="w1-project">
+            <h2><span class="icon">📈</span>写作 Task 1 — 线图+预测：人口增长 (Chart 5)</h2>
+            <p><strong>图形：</strong> A国与B国人口从2000到2050（含预测）</p>
+            <figure class="chart-figure">
+                <img src="https://cdnjson.com/images/2026/07/04/4.jpg" alt="Chart 5: Population of Country A and Country B (2000–2050)" loading="lazy">
+                <figcaption>Chart 5 — Population of Country A and Country B with projections to 2050</figcaption>
+            </figure>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>考点</th><th>原文范例</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>引言（含预测）</strong></td><td>"The graph gives information about population growth … from the year 2000 <em>with predicted changes to 2050</em>."</td></tr>
+                        <tr><td><strong>过去→现在</strong></td><td>"In 2000, Country B's population <em>stood at</em> 1.25 billion and this number <em>rose steadily to where it is currently at</em> around 1.43 billion."</td></tr>
+                        <tr><td><strong>预测：峰值</strong></td><td>"It <em>is projected to peak at</em> 1.45 billion in 2025"</td></tr>
+                        <tr><td><strong>预测：平稳→下降</strong></td><td>"when the number will <em>level off</em> and start to <em>decline</em>"</td></tr>
+                        <tr><td><strong>预测：将来完成</strong></td><td>"It <em>is expected that by 2050</em> the population <em>will have dropped slightly</em> to 1.4 billion."</td></tr>
+                        <tr><td><strong>对比</strong></td><td>"<em>In contrast, although</em> the population of Country A started at just one billion in 2000, it <em>has increased rapidly</em> to about 1.34 billion today."</td></tr>
+                        <tr><td><strong>预测：持续趋势</strong></td><td>"The data <em>indicate</em> it <em>will continue its upward surge, overtaking</em> Country B in 2030 and <em>reaching a peak of</em> 1.6 billion by 2050."</td></tr>
+                        <tr><td><strong>最终总结对比</strong></td><td>"<em>Overall, the major difference</em> … Country B <em>is forecast to start falling</em> after 2030 <em>whereas</em> Country A <em>will continue to soar</em>."</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section sec-writing1" id="w1-gender">
+            <h2><span class="icon">📊</span>写作 Task 1 — 柱状图：大学男女教师比例 (Chart 6)</h2>
+            <figure class="chart-figure">
+                <img src="https://cdnjson.com/images/2026/07/04/5.jpg" alt="Chart 6: Male and female academic staff across faculties (2021)" loading="lazy">
+                <figcaption>Chart 6 — Percentage of male and female academic staff members across faculties (2021)</figcaption>
+            </figure>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>考点</th><th>原文范例</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>引言</strong></td><td>"The bar chart shows <em>the proportion of men and women</em> who taught in seven different faculties of a particular university in 2021."</td></tr>
+                        <tr><td><strong>总体差异概括</strong></td><td>"There was a <em>large gender disparity</em> in some faculties: engineering was <em>dominated by</em> male academics <em>whereas</em> education had the <em>highest percentage</em> of female academics."</td></tr>
+                        <tr><td><strong>具体数据</strong></td><td>"<em>Notably, 85%</em> of the engineering teachers were male and <em>only 15%</em> female."</td></tr>
+                        <tr><td><strong>分数表达</strong></td><td>"<em>Three quarters</em> of the academic staff in education were women, with <em>just 25%</em> males."</td></tr>
+                        <tr><td><strong>平衡描述</strong></td><td>"<em>However</em>, other faculties were <em>more balanced</em> in their composition."</td></tr>
+                        <tr><td><strong>近似相等</strong></td><td>"In medicine, gender representation was <em>almost equal</em>"</td></tr>
+                        <tr><td><strong>稍多于一半</strong></td><td>"in arts <em>slightly more than half</em> the academics were female (55%)"</td></tr>
+                        <tr><td><strong>相同比例</strong></td><td>"<em>It is interesting to note that</em> business and science had <em>the same proportions</em> … with 65% male to 35% female"</td></tr>
+                        <tr><td><strong>总结</strong></td><td>"<em>Although</em> … women <em>made up half</em> the faculty of medicine and were <em>predominant</em> in education and arts."</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section sec-writing1" id="w1-process">
+            <h2><span class="icon">🔧</span>写作 Task 1 — 流程图：太阳能水泵</h2>
+            <figure class="chart-figure">
+                <img src="https://cdnjson.com/images/2026/07/04/6.jpg" alt="Diagram: Solar powered water pump" loading="lazy">
+                <figcaption>Diagram — How a solar powered water pump works</figcaption>
+            </figure>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>考点</th><th>原文范例</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>引言（三部分概述）</strong></td><td>"The diagram <em>demonstrates how</em> a solar powered water pump is used to supply water for a village. <em>There are three main components to the system</em>: a solar panel, an underground bore or well with a water pump inside it, and a tank…"</td></tr>
+                        <tr><td><strong>步骤一</strong></td><td>"<em>The first part of the process involves</em> collecting sunlight to power the pump."</td></tr>
+                        <tr><td><strong>描述位置</strong></td><td>"A solar panel <em>consisting of</em> photovoltaic cells <em>is mounted facing the sun on a raised pole well above the ground</em>."</td></tr>
+                        <tr><td><strong>步骤二</strong></td><td>"DC electricity <em>is collected when</em> the panel is exposed to sunlight."</td></tr>
+                        <tr><td><strong>步骤三</strong></td><td>"This DC current <em>travels from</em> the panel <em>to power</em> a water pump, <em>which is suspended below the water level inside</em> an underground well or bore."</td></tr>
+                        <tr><td><strong>步骤四</strong></td><td>"The DC power <em>is used to pump</em> water from the well <em>into an outlet pipe which runs from</em> the pump <em>up</em> the well <em>through</em> the bore cap and <em>into the top of</em> a water tank <em>which is situated on</em> the ground nearby."</td></tr>
+                        <tr><td><strong>步骤五（结果）</strong></td><td>"The water <em>then runs in a pipe to</em> a village, <em>where it provides</em> fresh water to the residents."</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section sec-writing2" id="w2-global">
+            <h2><span class="icon">🌍</span>写作 Task 2 — 全球化：Positive or Negative?</h2>
+            <p><strong>题型：</strong> To what extent is globalisation a positive or negative development?</p>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>考点</th><th>原文范例</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>引入背景</strong></td><td>"Globalisation is here to stay, <em>driven by</em> advances in information technology and <em>resulting in</em> scientific, technological and economic progress and increased international trade and investment."</td></tr>
+                        <tr><td><strong>概述正反两面</strong></td><td>"It has had <em>wide-ranging positive and negative effects</em> on employment and economic development, scientific research, language and culture, global health and the environment."</td></tr>
+                        <tr><td><strong>正面论点1-4</strong></td><td>"global distribution of labour" → "better employment prospects … more diverse workplaces" → "capital and industrial resources have migrated to developing countries … boosting local economies" → "greater contact between different cultures" → "<em>unprecedented</em> level of global scientific research … <em>subsequent explosion of knowledge</em>"</td></tr>
+                        <tr><td><strong>反面论点1-4</strong></td><td>"when a catastrophe occurs … this affects the whole world" → "virus … spreads rapidly, threatening worldwide health" → "minority languages are <em>dying out</em>" → "levels of pollution are rising as countries <em>strive for</em> economic growth and <em>a competitive edge</em>"</td></tr>
+                        <tr><td><strong>结论—辩证总结</strong></td><td>"globalisation is a <em>double-edged sword</em> that has created jobs and promoted international cooperation <em>but has led to</em> cultural losses, more environmental damage, increased health risks and exposure to economic crises."</td></tr>
+                        <tr><td><strong>结论—升华</strong></td><td>"our world will <em>continue to shrink</em> as technology expands, and we need to accept globalisation as <em>a fact of life</em> in the 21st century."</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section sec-writing2" id="w2-pe">
+            <h2><span class="icon">🏃</span>写作 Task 2 — 体育课：Discuss Both Views</h2>
+            <p><strong>题型：</strong> Should physical education be compulsory? Discuss both views + your opinion.</p>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>考点</th><th>原文范例</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>引入背景</strong></td><td>"Physical activity is <em>widely commended for</em> its health benefits. <em>Apart from</em> increasing physical fitness, it <em>boosts</em> brain function, and <em>thus</em> academic performance, and <em>reduces the likelihood of</em> obesity, cardiovascular disease and other illnesses."</td></tr>
+                        <tr><td><strong>限定/转折</strong></td><td>"<em>However</em>, physical education, <em>although important</em>, is <em>not the only consideration</em> for better public health."</td></tr>
+                        <tr><td><strong>观点一</strong></td><td>"schools should <em>bear the major responsibility</em> … especially given the <em>sedentary lifestyle</em> favoured by many school age children"<br>"Compulsory PE … may be the major, <em>or indeed the only</em>, form of physical activity"<br>"<em>has the potential to foster a lifelong interest</em>"</td></tr>
+                        <tr><td><strong>观点二</strong></td><td>"schools <em>cannot be expected to</em> solve the health problems of society <em>unaided</em>"</td></tr>
+                        <tr><td><strong>举例+数据</strong></td><td>"<em>For example</em>, … <em>the latest statistics reveal that</em> obesity has <em>overtaken</em> smoking as the major threat to health"</td></tr>
+                        <tr><td><strong>描述性细节</strong></td><td>"international fast food outlets that serve <em>energy-dense, nutrient-poor</em> food such as burgers, pizza and pies at relatively cheap prices"</td></tr>
+                        <tr><td><strong>个人观点（有力）</strong></td><td>"the government needs to take <em>immediate and drastic action</em> … <em>legislating against the proliferation of</em> fast food businesses, <em>raising taxes on</em> …, <em>removing tax from</em> …, <em>banning all advertising of</em> …"</td></tr>
+                        <tr><td><strong>结论—综合方案</strong></td><td>"A <em>multifaceted approach</em> which combines schools and public initiatives, is the best way to improve public health."</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section sec-writing2" id="w2-chores">
+            <h2><span class="icon">🧹</span>写作 Task 2 — 孩子做家务：Discuss Both Views</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>考点</th><th>原文范例</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>引入争议</strong></td><td>"Whether a child should do chores or not has <em>long been a matter of discussion</em> amongst childhood experts and parents."</td></tr>
+                        <tr><td><strong>概述双方</strong></td><td>"Some think children benefit … while others disagree. There are many <em>compelling reasons</em> offered by both sides."</td></tr>
+                        <tr><td><strong>反方观点</strong></td><td>"children should be free to play … <em>should not be saddled with</em> chores … they do not have <em>the patience or competence required</em>"<br>"Older children <em>should be committed to</em> their studies and <em>ought to spend time on</em> homework"</td></tr>
+                        <tr><td out</ while <em>preparing the child for independent living</em> later in life"</td></tr>
+                        <tr><td><strong>限定条件</strong></td><td>"Older children with heavy study schedules <em>could be asked to help only at the weekend or during vacation time</em>."</td></tr>
+                        <tr><td><strong>个人观点</strong></td><td>"chores can be <em>regarded as a teaching tool</em> — <em>sooner or later</em> children must learn how to take care of themselves."</td></tr>
+                        <tr><td><strong>建议</strong></td><td>"parents should <em>lead by example</em> … chores must be <em>age-related and rotated</em> … <em>above all</em>, parents should not expect perfection."</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section sec-writing2" id="w2-parents">
+            <h2><span class="icon">👨‍👩‍👧</span>写作 Task 2 — 父母决定孩子自由时间：Should型</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>考点</th><th>原文范例</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>引入立场</strong></td><td>"The way that children spend their leisure hours should always be <em>a concern for</em> their parents. <em>However</em>, it is important to allow children the freedom to interact with classmates and friends, <em>within reason</em>."</td></tr>
+                        <tr><td><strong>科研支撑</strong></td><td>"<em>Research indicates that</em> social skills such as negotiating, turn taking, creative problem solving, and conflict resolution are <em>invaluable in later life</em> … best learned <em>in the context of unstructured play</em>."</td></tr>
+                        <tr><td><strong>深层论证</strong></td><td>"young people learn communication skills … <em>while reliving the excitement with friends</em>. This <em>holds true even for</em> relatively passive, or solitary, activities …"</td></tr>
+                        <tr><td><strong>让步转折</strong></td><td>"<em>On the other hand</em>, parents must <em>be aware of</em> what their children are doing … <em>prepared to put a stop to</em> any free-time pursuits … <em>neither healthy nor age-appropriate</em>."</td></tr>
+                        <tr><td><strong>灵活原则</strong></td><td>"<em>Discretion and judgement are important here.</em> … <em>provided there is a balance of work and play</em> … they should <em>step back and allow</em> youngsters to enjoy their leisure in their own way."</td></tr>
+                        <tr><td><strong>结论</strong></td><td>"children should have the freedom to do what their friends do, but … parents need to <em>keep a watchful eye</em> and be prepared to <em>give guidance where necessary</em>."</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section sec-writing2" id="w2-solar">
+            <h2><span class="icon">☀️</span>写作 Task 2 — 太阳能：Advantages & Disadvantages + 原因</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>考点</th><th>原文范例</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>原因一</strong></td><td>"burning fossil fuels <em>adds carbon to the atmosphere</em> and thus <em>accelerates global warming and climate change</em>."</td></tr>
+                        <tr><td><strong>原因二</strong></td><td>"nuclear power is <em>potentially unsafe</em> … <em>associated pollution from radioactive waste</em>."</td></tr>
+                        <tr><td><strong>优点一</strong></td><td>"after the initial installation, it is <em>entirely free and renewable</em>, so there are <em>no extra costs involved</em>"</td></tr>
+                        <tr><td><strong>优点二</strong></td><td>"<em>silent and environmentally friendly</em> — it does not <em>destroy or poison</em> the ecosystem … no pollutants or toxic residue produced"</td></tr>
+                        <tr><td><strong>优点三</strong></td><td>"produced where it is needed … <em>no energy wasted on transport</em> … <em>decentralisation</em> … <em>more self-reliant communities</em>"</td></tr>
+                        <tr><td><strong>优点四</strong></td><td>"employment opportunities … becoming <em>less expensive, more available and much more efficient</em>."</td></tr>
+                        <tr><td><strong>缺点一</strong></td><td>"<em>totally reliant on sunlight</em>, which is not always constant … some regions where it <em>may not be practicable</em>."</td></tr>
+                        <tr><td><strong>缺点二</strong></td><td>"does not work at night … <em>must be stored in large batteries</em>."</td></tr>
+                        <tr><td><strong>缺点三</strong></td><td>"panels tend to be <em>big and cumbersome</em> … initial purchase and installation … is <em>costly</em>."</td></tr>
+                        <tr><td><strong>个人结论</strong></td><td>"the benefits … <em>far outweigh the drawbacks, provided that</em> there is sufficient sunlight available."</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section sec-writing2" id="w2-arts">
+            <h2><span class="icon">🎨</span>写作 Task 2 — 艺术科目：Agree or Disagree</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>考点</th><th>原文范例</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>承认对方合理性</strong></td><td>"Students spend a great deal of time and money on tertiary study; <em>therefore</em>, vocational subjects would be a better investment <em>in terms of</em> immediate job opportunities."</td></tr>
+                        <tr><td><strong>转折</strong></td><td>"<em>However</em>, not everyone has <em>an aptitude for</em> science, engineering or medicine …"</td></tr>
+                        <tr><td><strong>论点一（思维能力）</strong></td><td>"students learn a <em>valuable set of skills</em>. They become <em>active thinkers</em> … <em>rather than passive learners</em> who memorise facts"</td></tr>
+                        <tr><td><strong>具体技能</strong></td><td>"<em>proficient at</em> critical and moral thinking, argumentation and debate … <em>examine and analyse topical issues</em> or <em>challenge the status quo</em>"</td></tr>
+                        <tr><td><strong>现实需求</strong></td><td>"<em>What is more</em>, scandals in business and government <em>emphasise the need for ethics</em>"</td></tr>
+                        <tr><td><strong>互补关系</strong></td><td>"If … they also have training in logic … <em>more likely to be able to</em> solve problems, create initiatives, <em>identify bias</em> and <em>avoid major pitfalls</em>"</td></tr>
+                        <tr><td><strong>强烈立场</strong></td><td>"<em>I wholeheartedly disagree</em> with the statement that arts subjects should not be taught."</td></tr>
+                        <tr><td><strong>升华</strong></td><td>"we need specialist graduates in arts subjects to <em>make their contribution to a well-rounded society</em>."</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section sec-summary" id="summary">
+            <h2><span class="icon">📋</span>评分标准与备考总表</h2>
+            <h3>口语四项评分标准</h3>
+            <div class="quote-block key"><span class="quote-label ql-key">官方原文</span>"口语：<strong>流利性与连贯性</strong>、<strong>词汇丰富度</strong>、<strong>语法多样性及准确性</strong>、<strong>发音</strong>"</div>
+            <h3>写作四项评分标准</h3>
+            <div class="quote-block key"><span class="quote-label ql-key">官方原文</span>"写作：<strong>任务完成及回应情况</strong>、<strong>连贯与衔接</strong>、<strong>词汇丰富度</strong>、<strong>语法多样性及准确性</strong>"</div>
+            <h3>最终核心考点一览</h3>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>维度</th><th>核心考点</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>流利度</strong></td><td>使用 "Well" "Oh" "You know" "In fact" 等争取思考时间，避免长时间停顿</td></tr>
+                        <tr><td><strong>扩展能力</strong></td><td>回答 → 原因/解释 → 举例 → 反面/替代观点 → 个人经验</td></tr>
+                        <tr><td><strong>时态意识</strong></td><td>Part 2 必须根据话题类型正确使用过去/现在/将来时态</td></tr>
+                        <tr><td><strong>词汇</strong></td><td>口语追求自然地道（习语+短语动词），写作追求精准多样（学术词汇+同义替换）</td></tr>
+                        <tr><td><strong>语法</strong></td><td>口语多用关系从句、名词化、比较结构；写作多用复合句、条件句、被动语态</td></tr>
+                        <tr><td><strong>连贯衔接</strong></td><td>小作文用逻辑分组 + 对比词；大作文用清晰段落 + 衔接词</td></tr>
+                        <tr><td><strong>任务完成</strong></td><td>小作文必须有 overview；大作文必须完整回应所有问题点</td></tr>
+                        <tr><td><strong>发音</strong></td><td>重音、语调、节奏自然（口语独有标准）</td></tr>
+                        <tr><td><strong>风格区分</strong></td><td>口语 ≠ 书面语：口语避免正式学术词汇（如 prestigious, alluring），写作避免口语化表达</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </div>
+
+    <button class="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'});" title="回到顶部">↑</button>
+
+</body>
+</html>
